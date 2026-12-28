@@ -1,0 +1,17 @@
+# Hollyhill
+
+> Hollyhill is a bookkeeping app for the Mac, made for app developers in Germany whose income comes from App Store and Google Play payouts. It is not released yet and will be available on the Mac App Store.
+
+- **For:** sole traders (Einzelunternehmer) with a Gewerbe under the small-business rule (Kleinunternehmer, §19 UStG). Not for businesses that charge German VAT and not for companies such as a GmbH.
+- **Does:** creates the invoice for every Apple and Google payout, records expenses with receipts, prepares the EÜR line by line and shows the VAT owed on services from abroad (§13b UStG).
+- **Data:** stored locally on the Mac, no account, no Hollyhill server. Encrypted backups to a folder the user chooses.
+- **Requires:** macOS 26 or later. The app is in German.
+- **Not tax advice.**
+- **Author:** Leon Latsch, Hamburg, Germany. Contact: hello@hollyhill.app
+
+## Pages
+
+- [Home](https://hollyhill.app/)
+- [Cancel subscription](https://hollyhill.app/kuendigen/)
+- [Privacy policy](https://hollyhill.app/datenschutz/)
+- [Imprint](https://hollyhill.app/impressum/)
