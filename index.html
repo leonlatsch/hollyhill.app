@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-de="Hollyhill – Buchhaltung und EÜR für App-Entwickler" data-en="Hollyhill – Bookkeeping for app developers in Germany">Hollyhill – Buchhaltung und EÜR für App-Entwickler</title>
-  <meta name="description" content="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR. Mac-App für App-Entwickler in Deutschland." data-de="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR. Mac-App für App-Entwickler in Deutschland." data-en="Invoices for App Store and Google Play payouts, expenses and the EÜR. A Mac app for app developers in Germany.">
+  <meta name="description" content="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR, GoBD-konform gebucht. Mac-App für App-Entwickler in Deutschland." data-de="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR, GoBD-konform gebucht. Mac-App für App-Entwickler in Deutschland." data-en="Invoices for App Store and Google Play payouts, expenses and the EÜR. A Mac app for app developers in Germany.">
   <meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://hollyhill.app/">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Hollyhill">
   <meta property="og:url" content="https://hollyhill.app/">
   <meta property="og:title" content="Hollyhill – Buchhaltung und EÜR für App-Entwickler">
-  <meta property="og:description" content="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR. Mac-App für App-Entwickler in Deutschland.">
+  <meta property="og:description" content="Rechnungen zu App-Store- und Google-Play-Auszahlungen, Ausgaben und die EÜR, GoBD-konform gebucht. Mac-App für App-Entwickler in Deutschland.">
   <meta property="og:image" content="https://hollyhill.app/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -57,10 +57,10 @@
     <section class="wrap hero">
       <div>
         <h1><span class="de">Deine App&#8209;Buchhaltung, fertig bis zur EÜR</span><span class="en">Your app bookkeeping, done right up to the EÜR</span></h1>
-        <p class="lead"><span class="de">Rechnungen, Ausgaben und die Gewinnermittlung fürs Finanzamt (EÜR). Von einem App-Entwickler für App-Entwickler in Deutschland.</span><span class="en">Invoices, expenses and the EÜR, the profit statement for the German tax office. By an app developer, for app developers in Germany.</span></p>
+        <p class="lead"><span class="de">Rechnungen, Ausgaben und die Gewinnermittlung fürs Finanzamt (EÜR), GoBD-konform gebucht. Von einem App-Entwickler für App-Entwickler in Deutschland.</span><span class="en">Invoices, expenses and the EÜR, the profit statement for the German tax office, booked the way German rules (GoBD) ask for. By an app developer, for app developers in Germany.</span></p>
         <div class="store">
-          <span class="badge"><span class="de">Demnächst im</span><span class="en">Coming soon to the</span><strong>Mac App Store</strong></span>
-          <span><span class="de">Für Macs ab macOS 26</span><span class="en">For Macs with macOS 26 or later</span></span>
+          <picture class="de"><source srcset="/assets/mac-app-store-de-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/mac-app-store-de.svg" alt="Laden im Mac App Store" width="187" height="48"></picture><picture class="en"><source srcset="/assets/mac-app-store-en-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></picture>
+          <span><span class="de">Demnächst, für Macs ab macOS 26</span><span class="en">Coming soon, for Macs with macOS 26 or later</span></span>
         </div>
       </div>
       <div class="stack" aria-hidden="true">
@@ -69,6 +69,11 @@
         <div class="paper" data-place="2"><picture><source srcset="/assets/PaperInvoice-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/PaperInvoice.svg" alt="" width="88" height="114"></picture><div class="imprints"></div></div>
         <div class="stamp"><picture><source srcset="/assets/PaperStamp-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/PaperStamp.svg" alt="" width="46" height="50"></picture></div>
       </div>
+    </section>
+
+    <section class="wrap screenshot">
+      <picture class="de"><source srcset="/assets/screenshot-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/screenshot.webp" alt="Hollyhill mit den Buchungen des Jahres 2026 und der Rechnung zu einer Google-Play-Auszahlung" width="2662" height="1680" loading="lazy"></picture>
+      <picture class="en"><source srcset="/assets/screenshot-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/screenshot.webp" alt="Hollyhill showing the bookings of 2026 and the invoice for a Google Play payout. The app is in German." width="2662" height="1680" loading="lazy"></picture>
     </section>
 
     <div class="shows">
@@ -103,6 +108,24 @@
       </section>
       <section class="wrap show show--flipped">
         <div class="show-text">
+          <h2><span class="de">GoBD-konform buchen, ohne die Regeln zu lernen</span><span class="en">GoBD-compliant books without learning the rules</span></h2>
+          <p><span class="de">Das Finanzamt will Bücher, in denen nichts unbemerkt verschwindet. In Hollyhill bekommt jede Buchung eine fortlaufende Nummer und eine Prüfsumme. Fehler korrigierst du per Storno, das Original bleibt stehen.</span><span class="en">The tax office wants books where nothing disappears unnoticed. In Hollyhill every booking gets a sequential number and a checksum. You fix mistakes with a cancellation, and the original stays.</span></p>
+          <p><span class="de">Kommt eine Betriebsprüfung, exportierst du das ganze Jahr samt Belegen in einer ZIP-Datei.</span><span class="en">If you get audited, you export the whole year with all receipts as one ZIP file.</span></p>
+        </div>
+        <figure>
+          <div class="sheet form">
+            <table>
+              <tr class="cancelled"><td>260014</td><th scope="row">Cloud-Hosting<small><span class="de">Storniert</span><span class="en">Cancelled</span></small></th><td>42,00 €</td></tr>
+              <tr><td>260015</td><th scope="row"><span class="de">Storno von 260014</span><span class="en">Cancels 260014</span></th><td>−42,00 €</td></tr>
+              <tr><td>260016</td><th scope="row">Cloud-Hosting<small><span class="de">Korrektur von 260014</span><span class="en">Corrects 260014</span></small></th><td class="minus">24,00 €</td></tr>
+            </table>
+            <p class="intact"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M12 2.500 4 5.500v6c0 4.800 3.300 8.500 8 10 4.700-1.500 8-5.200 8-10v-6z" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="m8.500 12 2.500 2.500 4.500-5" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="de">Nummern lückenlos, Buchungen unverändert</span><span class="en">No gaps in the numbers, no booking changed</span></p>
+          </div>
+          <figcaption><span class="de">Beispiel. Rechtzeitig und vollständig buchen musst du selbst. Ein amtliches GoBD-Zertifikat gibt es für keine Software.</span><span class="en">Example. Booking on time and completely is up to you. No software has an official GoBD certificate.</span></figcaption>
+        </figure>
+      </section>
+      <section class="wrap show">
+        <div class="show-text">
           <h2><span class="de">Die EÜR, Zeile für Zeile</span><span class="en">The EÜR, line by line</span></h2>
           <p><span class="de">Hollyhill sortiert jede Buchung in die richtige Zeile. Am Jahresende überträgst du fertige Beträge in ELSTER.</span><span class="en">Hollyhill puts every booking on the right line. At the end of the year you copy finished amounts into ELSTER, the tax office’s online portal.</span></p>
         </div>
@@ -120,7 +143,7 @@
           <figcaption><span class="de">Beispiel mit den Zeilen der Anlage EÜR 2026.</span><span class="en">Example with the line numbers of the 2026 EÜR form.</span></figcaption>
         </figure>
       </section>
-      <section class="wrap show">
+      <section class="wrap show show--flipped">
         <div class="show-text">
           <h2><span class="de">Umsatzsteuer auf Auslandskäufe</span><span class="en">VAT on purchases from abroad</span></h2>
           <p><span class="de">Auch als Kleinunternehmer schuldest du 19 % auf viele Dienste aus dem Ausland. Hollyhill erkennt das und zeigt dir, wie viel du bis wann zahlen musst.</span><span class="en">Even as a small business (Kleinunternehmer) you owe 19% on many services from abroad. Hollyhill spots them and shows how much you have to pay and by when.</span></p>
@@ -149,8 +172,6 @@
           <div><dt><span class="de">Rechnungen an Kunden</span><span class="en">Customer invoices</span></dt><dd><span class="de">Für den Auftrag nebenbei, mit dem Hinweis für Kleinunternehmer.</span><span class="en">For the odd job on the side, with the small-business note.</span></dd></div>
           <div><dt><span class="de">XRechnung als Beleg</span><span class="en">XRechnung as a receipt</span></dt><dd><span class="de">Datei reinziehen, Lieferant und Betrag sind ausgefüllt.</span><span class="en">Drop the file in, supplier and amount are filled in.</span></dd></div>
           <div><dt><span class="de">Belege aufteilen</span><span class="en">Splitting receipts</span></dt><dd><span class="de">Mehrere Gegenstände auf einer Rechnung werden einzelne Buchungen.</span><span class="en">Several items on one invoice become separate bookings.</span></dd></div>
-          <div><dt><span class="de">Korrektur per Storno</span><span class="en">Corrections by cancellation</span></dt><dd><span class="de">Gebuchtes wird nie heimlich geändert. So sehen es auch die GoBD vor.</span><span class="en">Booked entries are never quietly changed, as the German bookkeeping rules (GoBD) expect.</span></dd></div>
-          <div><dt><span class="de">Betriebsprüfungs-Export</span><span class="en">Tax audit export</span></dt><dd><span class="de">Alle Daten eines Jahres in einer ZIP-Datei, falls das Finanzamt fragt.</span><span class="en">All data of a year in one ZIP file, in case the tax office asks.</span></dd></div>
       </dl>
     </section>
 
@@ -166,8 +187,12 @@
       <div class="wrap block closing-inner">
         <div>
           <h2><span class="de">Ist das was für mich?</span><span class="en">Is it for me?</span></h2>
-          <p><span class="de">Ja, wenn du Apps über den App Store oder Google Play verkaufst und in Deutschland als Einzelunternehmer mit Gewerbe und Kleinunternehmerregelung arbeitest. Oder das gerade vorhast: Hollyhill zeigt dir, was wann zu tun ist.</span><span class="en">Yes, if you sell apps on the App Store or Google Play and work in Germany as a sole trader with a registered trade (Gewerbe) under the small-business rule (Kleinunternehmer). Or if you plan to: Hollyhill shows you what to do and when.</span></p>
-          <p><span class="de">Nein, wenn du deutsche Umsatzsteuer berechnest oder eine GmbH hast.</span><span class="en">No, if you charge German VAT or run a company such as a GmbH.</span></p>
+          <dl class="fit">
+            <div><dt><span class="de">Ja</span><span class="en">Yes</span></dt><dd><span class="de">Du verkaufst Apps im App Store oder bei Google Play, hast ein Gewerbe in Deutschland und bist Kleinunternehmer.</span><span class="en">You sell apps on the App Store or Google Play, have a registered trade (Gewerbe) in Germany and use the small-business rule (Kleinunternehmer).</span></dd></div>
+            <div><dt><span class="de">Ja, auch ohne Gewerbe</span><span class="en">Yes, even before you register</span></dt><dd><span class="de">Du fängst gerade erst an. Hollyhill zeigt dir, was wann zu tun ist.</span><span class="en">You are just starting out. Hollyhill shows you what to do and when.</span></dd></div>
+            <div><dt><span class="de">Noch nicht</span><span class="en">Not yet</span></dt><dd><span class="de">Du berechnest deutsche Umsatzsteuer. Die Regelbesteuerung ist noch nicht enthalten.</span><span class="en">You charge German VAT. Regular taxation (Regelbesteuerung) is not included yet.</span></dd></div>
+            <div><dt><span class="de">Nein</span><span class="en">No</span></dt><dd><span class="de">Du hast eine GmbH oder UG.</span><span class="en">You run a company such as a GmbH or UG.</span></dd></div>
+          </dl>
           <p class="en">The app itself is in German for now.</p>
           <p class="hint"><span class="de">Hollyhill ersetzt keine Steuerberatung.</span><span class="en">Hollyhill does not replace a tax adviser.</span></p>
         </div>
@@ -179,7 +204,7 @@
               <figcaption><a href="https://leonlatsch.dev">Leon Latsch</a>, <span class="de">Indie-Entwickler aus Hamburg</span><span class="en">indie developer from Hamburg</span></figcaption>
             </div>
           </figure>
-          <div class="store"><span class="badge"><span class="de">Demnächst im</span><span class="en">Coming soon to the</span><strong>Mac App Store</strong></span></div>
+          <div class="store"><picture class="de"><source srcset="/assets/mac-app-store-de-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/mac-app-store-de.svg" alt="Laden im Mac App Store" width="187" height="48"></picture><picture class="en"><source srcset="/assets/mac-app-store-en-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/mac-app-store-en.svg" alt="Download on the Mac App Store" width="187" height="48"></picture><span><span class="de">Demnächst</span><span class="en">Coming soon</span></span></div>
         </div>
       </div>
     </section>
