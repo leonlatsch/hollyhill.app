@@ -788,7 +788,7 @@ figcaption {
   }
 
   .stack {
-    --u: clamp(1.05px, 0.31vw, 1.5px);
+    display: none;
   }
 }
 
