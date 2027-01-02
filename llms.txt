@@ -4,6 +4,7 @@
 
 - **For:** sole traders (Einzelunternehmer) with a Gewerbe under the small-business rule (Kleinunternehmer, §19 UStG). Businesses that charge German VAT (Regelbesteuerung) are not supported yet. Not for companies such as a GmbH or UG.
 - **Does:** creates the invoice for every Apple and Google payout, records expenses with receipts, prepares the EÜR line by line and shows the VAT owed on services from abroad (§13b UStG).
+- **Handbook:** built into the app. Explains step by step how to get the EÜR and the §13b VAT return into ELSTER, with examples, sources and the date of the last check.
 - **GoBD:** sequential numbers without gaps, a checksum for every booking, corrections only by cancellation (Storno), and an export of a whole year for a tax audit. There is no official GoBD certificate for software.
 - **Data:** stored locally on the Mac, no account, no Hollyhill server. Encrypted backups to a folder the user chooses.
 - **Requires:** macOS 26 or later. The app is in German.
